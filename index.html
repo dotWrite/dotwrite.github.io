@@ -4,127 +4,288 @@
   <meta charset="utf-8">
   <meta name="google-site-verification" content="7ur7dYdtXskEOhwMZGLCdH3teU7cSdjleASvqZAh1Oo" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DotWrite — Lightweight rich-text editor for Mac and Windows</title>
-  <meta name="description" content="Write notes, edit tables, format code and embed images in DotWrite. Free forever, community-driven and local-first for Apple Silicon Macs and Windows x64.">
+  <title>DotWrite — Free, local-first rich-text editor for Mac and Windows</title>
+  <meta name="description" content="Write offline with DotWrite, a lightweight rich-text editor for Mac and Windows. Keep tables, code, images and files in one document. Free forever.">
   <link rel="canonical" href="https://dotwrite.github.io/">
-  <meta name="theme-color" content="#fafbf7">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DotWrite">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="DotWrite — Just write.">
-  <meta property="og:description" content="A lightweight editor for Mac and Windows. Free forever, with drafts saved on your device.">
+  <meta property="og:description" content="A lightweight, local-first rich-text editor for Mac and Windows. Free forever, shaped by the community.">
   <meta property="og:url" content="https://dotwrite.github.io/">
-  <meta property="og:image" content="https://dotwrite.github.io/assets/kyoto.png">
-  <meta property="og:image:width" content="1920">
-  <meta property="og:image:height" content="1208">
-  <meta property="og:image:alt" content="An itinerary in DotWrite with an editable table and a floating toolbar">
+  <meta property="og:image" content="https://dotwrite.github.io/assets/share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Just write. A workshop launch plan open in DotWrite with a project banner and task table.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DotWrite — Just write.">
-  <meta name="twitter:description" content="Write notes, tables and code on Mac and Windows. Free forever.">
-  <meta name="twitter:image" content="https://dotwrite.github.io/assets/kyoto.png">
+  <meta name="twitter:description" content="A free, local-first rich-text editor for Mac and Windows. Write offline with tables, code, images and attachments.">
+  <meta name="twitter:image" content="https://dotwrite.github.io/assets/share.jpg">
+  <meta name="twitter:image:alt" content="Just write. A workshop launch plan open in DotWrite with a project banner and task table.">
   <link rel="icon" type="image/png" href="assets/dotwrite.png">
   <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/cover.webp" as="image">
   <link rel="stylesheet" href="site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "DotWrite Community Edition",
-    "alternateName": "DotWrite",
-    "url": "https://dotwrite.github.io/",
-    "operatingSystem": ["macOS (Apple Silicon)", "Windows x64"],
-    "applicationCategory": "ProductivityApplication",
-    "softwareVersion": "0.2.0",
-    "description": "A local-first rich-text editor for notes, tables, code, images and file attachments.",
-    "screenshot": "https://dotwrite.github.io/assets/kyoto.png",
-    "downloadUrl": ["https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg", "https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe"],
-    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "DotWrite",
+        "alternateName": ".write",
+        "url": "https://dotwrite.github.io/",
+        "inLanguage": "en",
+        "mainEntity": {"@id": "https://dotwrite.github.io/#software"}
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://dotwrite.github.io/#software",
+        "name": "DotWrite Community Edition",
+        "alternateName": ["DotWrite", ".write"],
+        "url": "https://dotwrite.github.io/",
+        "operatingSystem": ["macOS (Apple Silicon)", "Windows x64"],
+        "applicationCategory": "ProductivityApplication",
+        "softwareVersion": "0.2.0",
+        "description": "A lightweight, local-first rich-text editor for drafts with tables, code blocks, images and file attachments.",
+        "featureList": ["Rich text", "Tables with merged cells", "Syntax highlighting", "Images and attachments", "Local autosave", "Markdown, HTML and PDF export"],
+        "image": "https://dotwrite.github.io/assets/share.jpg",
+        "screenshot": ["https://dotwrite.github.io/assets/cover.webp", "https://dotwrite.github.io/assets/meeting.webp", "https://dotwrite.github.io/assets/schedule.webp", "https://dotwrite.github.io/assets/api.webp", "https://dotwrite.github.io/assets/proof.webp", "https://dotwrite.github.io/assets/export.webp", "https://dotwrite.github.io/assets/letter.webp"],
+        "downloadUrl": ["https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg", "https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe"],
+        "releaseNotes": "https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0",
+        "license": "https://github.com/dotWrite/dotWrite/blob/main/LICENSE",
+        "isAccessibleForFree": true,
+        "offers": {"@type": "Offer", "url": "https://dotwrite.github.io/#download", "price": "0", "priceCurrency": "USD"}
+      }
+    ]
   }
   </script>
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
-    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
-    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 16h6v-6M20 9V4h-5M4 15v5h5"/></symbol>
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.06 12.78c.03 3.26 2.87 4.35 2.9 4.37-.02.08-.45 1.55-1.5 3.07-.9 1.32-1.84 2.63-3.32 2.66-1.46.03-1.93-.86-3.6-.86-1.65 0-2.17.83-3.54.9-1.43.04-2.53-1.45-3.46-2.77-1.9-2.72-3.34-7.68-1.4-11.01a5.38 5.38 0 0 1 4.57-2.77c1.43-.03 2.78.96 3.6.96.83 0 2.39-1.2 4.05-1.03.69.03 2.63.28 3.87 2.1-.1.06-2.21 1.29-2.17 4.38ZM14.52 4.56c.76-.92 1.28-2.18 1.14-3.45-1.1.04-2.44.73-3.24 1.65-.7.81-1.32 2.09-1.15 3.31 1.23.1 2.49-.61 3.25-1.51Z"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9.2v9.2H2zm10.8 0H22v9.2h-9.2zM2 12.8h9.2V22H2zm10.8 0H22V22h-9.2z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.57.1.78-.24.78-.55v-2.13c-3.18.69-3.85-1.35-3.85-1.35-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.19 1.75 1.19 1.03 1.75 2.68 1.24 3.33.95.1-.73.4-1.24.73-1.52-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.45-2.27 1.18-3.07-.12-.28-.51-1.45.11-3.02 0 0 .96-.3 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.14-1.17 3.14-1.17.62 1.57.23 2.74.11 3.02.73.8 1.18 1.82 1.18 3.07 0 4.39-2.68 5.35-5.23 5.64.41.36.78 1.05.78 2.12v3.13c0 .31.2.66.79.55A11.4 11.4 0 0 0 12 .8Z"/></symbol>
   </svg>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap">
-    <a class="brand" href="./" aria-label=".write – DotWrite home"><span>.</span>write</a>
-    <nav aria-label="Primary">
+  <header class="nav wrap">
+    <a class="brand" href="./" aria-label=".write — DotWrite home"><span>.</span>write</a>
+    <nav aria-label="Main">
       <a href="#features">Features</a>
-      <a href="#install">Install</a>
+      <a href="#uses">Use cases</a>
       <a href="#community">Community</a>
-      <a class="github" href="https://github.com/dotWrite/dotWrite">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#faq">FAQ</a>
     </nav>
+    <a class="repo" aria-label="GitHub community repository" href="https://github.com/dotWrite/dotWrite"><svg aria-hidden="true"><use href="#github"/></svg>GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </header>
   <main id="main">
-    <div class="intro">
-      <section class="hero wrap" aria-labelledby="tagline">
-        <p class="edition"><i></i>DotWrite Community Beta <span>v0.2.0</span></p>
-        <h1 id="tagline">Just <em>write.<svg viewBox="0 0 340 28" aria-hidden="true"><path fill="currentColor" d="M3 23C35 4 184-6 302 8q45 6 33 10Q187 4 30 23Q-5 29 3 23Z"/></svg></em></h1>
-        <p class="lead">A lightweight rich-text editor for Mac and Windows. Keep your notes, tables, code and images together on your device.</p>
-        <div class="actions">
-          <div>
-            <a class="cta" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg" aria-describedby="mac-spec"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download for Mac</a>
-            <p class="specs" id="mac-spec">Apple Silicon <span>·</span> DMG <span>·</span> 7.3 MiB</p>
-          </div>
-          <div>
-            <a class="cta" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe" aria-describedby="win-spec"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download for Windows</a>
-            <p class="specs" id="win-spec">Windows x64 <span>·</span> EXE <span>·</span> 5.6 MiB</p>
-          </div>
+    <section class="hero" aria-labelledby="tagline">
+      <div class="intro">
+        <h1 id="tagline">Just <em>write</em><span>.</span></h1>
+        <p class="lead">DotWrite is a fast, <span>local-first</span> <span>rich-text</span> editor. <br>Keep notes, tables and files together, even offline.</p>
+        <div class="downloads" id="download">
+          <a class="button primary" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg" aria-describedby="mac-warning">
+            <svg aria-hidden="true"><use href="#apple"/></svg><span>Download for Mac<small>Apple Silicon · DMG</small></span>
+          </a>
+          <a class="button secondary" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe" aria-describedby="win-warning">
+            <svg aria-hidden="true"><use href="#windows"/></svg><span>Download for Windows<small>x64 · EXE</small></span>
+          </a>
         </div>
-        <p class="specs">Free forever <span>·</span> <a class="guide" href="#install">Installation guide <span aria-hidden="true">↓</span></a></p>
-      </section>
-      <figure class="sample">
-        <a class="window" href="assets/kyoto.png" aria-label="View full-size screenshot of a Kyoto itinerary in DotWrite"><img src="assets/kyoto.png" alt="Three drafts in DotWrite, with a Kyoto itinerary, editable table and floating formatting dock" fetchpriority="high" width="1920" height="1208"></a>
+        <p class="fine">Free forever <span>·</span> Community Beta <span>·</span> <a href="#install">Install &amp; security notes <svg aria-hidden="true"><use href="#down"/></svg></a></p>
+      </div>
+      <figure class="showcase">
+        <a href="assets/cover.webp" class="capture" aria-label="Enlarge the project plan in DotWrite">
+          <img src="assets/cover.webp" width="1920" height="1208" fetchpriority="high" alt="The Open Studio launch plan in DotWrite with a workshop banner, a table of tasks, owners and deadlines, and the floating formatting dock.">
+          <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
       </figure>
-    </div>
-    <section class="wrap features" id="features" aria-labelledby="features-title">
-      <div>
-        <p class="label">Inside the editor</p>
-        <h2 id="features-title">From a quick note <br>to a full draft.</h2>
-        <p>Type <kbd>/</kbd> to insert a heading, table or code block. Pin your favorite tools to the floating dock.</p>
-        <ul>
-          <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Paste spreadsheet cells into editable tables.</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Drop in files and resize images on the page.</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Keep syntax highlighting alongside your notes.</li>
-        </ul>
-        <a class="link" href="assets/studio.png">See a studio draft <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <a class="dark-shot" href="assets/code.png" aria-label="View full-size screenshot of code in dark mode"><img loading="lazy" src="assets/code.png" width="1920" height="1208" alt="A JavaScript code block in a dark DotWrite draft"></a>
     </section>
-    <section class="wrap install" id="install" aria-labelledby="install-title">
-      <div>
-        <p class="label">Community Beta · v0.2.0</p>
-        <h2 id="install-title">Install DotWrite.</h2>
-        <p><strong>macOS</strong> — The app and DMG are ad hoc signed without Apple Developer ID or notarization. Gatekeeper may block first launch. Read <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a>.</p>
-        <p><strong>Windows</strong> — The installer and app are unsigned. <a href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation">Microsoft Defender SmartScreen</a> may flag an unrecognized app. Windows may show an unknown publisher.</p>
-        <p>Keep security protections enabled. Never override a malware or tampering warning.</p>
-      </div>
-      <ol>
-        <li><h3>Check your download</h3><p>Choose the <a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt">Mac checksum</a> or <a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS-windows-x64.txt">Windows checksum</a> from <a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0">GitHub Releases</a>. Follow the <a href="https://github.com/dotWrite/dotWrite/blob/main/INSTALLATION.md">SHA-256 instructions</a> for your platform. Stop if the hash differs.</p></li>
-        <li><h3>Install the app</h3><p>On Mac, open the DMG and drag DotWrite to Applications. On Windows, run the EXE and follow the setup instructions. Only open a download you trust.</p></li>
-        <li><h3>Keep a portable copy</h3><p>Drafts save locally. Use <strong>File → Save As</strong> to keep a <strong>.write</strong> file with its attachments. Back up important work.</p></li>
-      </ol>
+
+    <section class="facts wrap" aria-label="DotWrite v0.2.0 measurements">
+      <div><strong>7.3 <small>MiB</small></strong><p>Mac installer <span>·</span> Apple Silicon</p></div>
+      <div><strong>5.6 <small>MiB</small></strong><p>Windows installer <span>·</span> x64</p></div>
+      <div><strong>127 <small>ms</small></strong><p>2,000-cell paste <span>·</span> browser test</p></div>
+      <details>
+        <summary>How we measured</summary>
+        <p>Installer sizes are rounded from the <a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0">v0.2.0 release files</a>. We tested the production editor in headless Chromium 156 on an Apple M3 Pro running macOS 15.8.3. We timed a simulated paste of 200 rows × 10 columns of tab-separated numbers through two animation frames. The median of nine runs was 126.8 ms. We checked all 2,000 cells each time. This measures the editor in a browser. Native app, clipboard and disk timings will vary.</p>
+      </details>
     </section>
-    <section id="community" aria-labelledby="community-title">
-      <div class="wrap community">
+
+    <section class="section wrap" id="features" aria-labelledby="feature-title">
+      <p class="eyebrow">Inside the editor</p>
+      <h2 id="feature-title">More than <em>plain text.</em></h2>
+      <div class="tour">
+        <div class="choices" aria-label="Editor examples" role="group">
+          <a href="assets/meeting.webp" data-alt="Meeting notes with bold decisions, a quotation and a list of next steps for Maya, Theo and Nina.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8V5h14v3m-7-3v14m-3 0h6m1-5v-2h7v2m-3.5-2v7"/></svg>
+            <div><h3>Rich text</h3><p>Type <kbd>/</kbd> for a heading or list. Put decisions in bold, quote a teammate and list who’s doing what.</p></div>
+          </a>
+          <a href="assets/schedule.webp" data-alt="A workshop schedule with a shared header, session names spanning two rows and a lunch break across four columns.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3 9h18M3 15h18M10 9v11"/></svg>
+            <div><h3>Editable tables</h3><p>Turn a pasted spreadsheet into a schedule. Resize columns and merge cells across rows or columns.</p></div>
+          </a>
+          <a href="assets/api.webp" data-alt="A JavaScript function that counts available seats, with line numbers, syntax highlighting and a worked example in dark mode.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5m-3-14-4 18"/></svg>
+            <div><h3>Code blocks</h3><p>Keep examples next to your code. Syntax highlighting and line numbers make it easy to point to the line that matters.</p></div>
+          </a>
+          <a href="assets/proof.webp" data-alt="A poster review in DotWrite with the design embedded above its attached PDF print proof.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11 11.8 20.2a6 6 0 0 1-8.5-8.5L13 2a4 4 0 0 1 5.7 5.7L9 17.4a2 2 0 0 1-2.8-2.8L15 5.8"/></svg>
+            <div><h3>Images &amp; files</h3><p>Resize an image on the page and attach the original PDF. Save both with your notes in one <strong>.write</strong> file.</p></div>
+          </a>
+          <a href="assets/export.webp" data-alt="DotWrite’s Export document dialog with Markdown selected for the workshop meeting notes.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 13v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/></svg>
+            <div><h3>Export</h3><p>Export notes as Markdown or HTML. For a copy that’s ready to read or print, save a PDF.</p></div>
+          </a>
+        </div>
+        <a class="demo" href="assets/meeting.webp">
+          <span class="capture">
+            <img width="1920" height="1208" loading="lazy" src="assets/meeting.webp" alt="Meeting notes with bold decisions, a quotation and a list of next steps for Maya, Theo and Nina.">
+            <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+          </span>
+          <span class="caption" aria-live="polite">Rich text · View full size</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="uses" class="uses" aria-labelledby="uses-title">
+      <div class="section wrap">
+        <p class="eyebrow">Use cases</p>
+        <h2 id="uses-title">From a quick note to <em>a whole project.</em></h2>
+        <div class="examples">
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 110 76">
+              <path class="tint" d="M49 28h38a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6h-3v10L72 58H49a6 6 0 0 1-6-6V34a6 6 0 0 1 6-6Z"/>
+              <path class="paper" d="M21 10h42a7 7 0 0 1 7 7v21a7 7 0 0 1-7 7H39L24 56V45h-3a7 7 0 0 1-7-7V17a7 7 0 0 1 7-7Z"/>
+              <path d="M25 22h33M25 31h21"/><circle class="seal" cx="84" cy="17" r="6"/>
+            </svg>
+            <h3>Meeting notes</h3>
+            <p>Capture decisions while they’re fresh. Copy the formatted list of next steps into an email for the team.</p>
+            <a class="text-link" href="assets/meeting.webp">Read the notes <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 110 76">
+              <path class="tint" d="m15 22 46-11 13 47-46 12z"/><path class="paper" d="m28 9 51 3-4 55-50-3z"/><path d="M36 19l22 1m-22 7 35 2m-36 5 29 2m-30 6 5 .2-.3 5-5-.2zm12 1 14 .7M33 53l5 .2-.3 5-5-.2zm12 1 10 .5"/><path class="seal" d="m61 52 26-35 7 5-26 35-10 6z"/><path d="m61 52 7 5m16-36 7 5m-33 37 5-3-3-2z"/>
+            </svg>
+            <h3>Everyday writing</h3>
+            <p>Draft a message to your book club. Keep a few reminders underneath, then copy just the part you want to send.</p>
+            <a class="text-link" href="assets/letter.webp">Read the draft <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 110 76">
+              <path class="tint" d="M21 20h71v44H21z"/><rect class="paper" x="16" y="13" width="71" height="45" rx="4"/><path d="M16 24h71M23 19h1m5 0h1m5 0h1m3 15-8 7 8 6m21-13 8 7-8 6m-8-17-6 21"/><path class="seal" d="m82 40 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
+            </svg>
+            <h3>Technical docs</h3>
+            <p>Explain a booking rule beside the code that applies it. Add a worked example so the next reader can check the result.</p>
+            <a class="text-link" href="assets/api.webp">See the example <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap section">
         <div>
-          <p class="label">Free forever · Community-driven</p>
-          <h2 id="community-title">Help shape DotWrite.</h2>
-          <p>Tell us what you write and what gets in your way. Participation is voluntary. Application source is private, and developers contribute by invitation.</p>
+          <p class="eyebrow">Local first</p>
+          <h2 id="privacy-title">Your words.<br><em>Your device.</em></h2>
+          <p>Start writing without an account. DotWrite saves drafts on your computer as you type, even when you’re offline.</p>
+          <p>Use <strong>File → Save As</strong> to keep a <strong>.write</strong> copy with its attachments. You choose where to back it up and who gets a copy.</p>
         </div>
-        <div class="links">
-          <a href="https://github.com/dotWrite/dotWrite/discussions">Join a discussion <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a href="https://github.com/dotWrite/dotWrite/issues/new/choose">Report a bug <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a href="https://github.com/dotWrite/dotWrite/blob/main/CONTRIBUTING.md">Volunteer to help <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="capture" href="assets/letter.webp" aria-label="Enlarge the personal draft in dark mode">
+          <img src="assets/letter.webp" loading="lazy" width="1920" height="1208" alt="An invitation to a book club with personal reminders below it and the Saved locally status visible in DotWrite.">
+          <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section id="community" class="section wrap split" aria-labelledby="community-title">
+      <div>
+        <p class="eyebrow">Community Edition · Free forever</p>
+        <h2 id="community-title">Help shape <em>DotWrite.</em></h2>
+        <p>Tell us about the last thing you wrote. Which shortcut saved you time? Which step took too many clicks?</p>
+        <p>We welcome sketches from designers and help from developers tracking down bugs. The app’s source is private. Volunteers join development by invitation.</p>
+      </div>
+      <div class="actions">
+        <a href="https://github.com/dotWrite/dotWrite/discussions">Join a discussion <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/dotWrite/dotWrite/issues/new/choose">Report a bug <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/dotWrite/dotWrite/blob/main/CONTRIBUTING.md">Volunteer to help <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+
+    <section class="section wrap split" id="faq" aria-labelledby="faq-title">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Good to <em>know.</em></h2>
+      </div>
+      <div class="questions">
+        <details>
+          <summary>Is DotWrite really free?</summary>
+          <p>Yes. DotWrite Community Edition is free forever. You can write without an account or a subscription.</p>
+        </details>
+        <details>
+          <summary>Which computers can run DotWrite?</summary>
+          <p>Community Beta v0.2.0 is for Apple Silicon Macs and Windows x64 PCs. Check your Mac’s chip in About This Mac or your PC’s system type in Settings → System → About.</p>
+        </details>
+        <details>
+          <summary>Can I work offline or switch computers?</summary>
+          <p>Yes. Write offline and move a saved <strong>.write</strong> file to your other computer to continue in DotWrite. Drafts don’t sync automatically. Edit a linked file in one window at a time and keep a separate backup.</p>
+        </details>
+        <details>
+          <summary>How do I share a draft?</summary>
+          <p>Use Copy formatted to paste into a compatible app, export a PDF for reading, or send a <strong>.write</strong> file to someone who needs the editable document and its attachments.</p>
+        </details>
+        <details>
+          <summary>How do I update the beta?</summary>
+          <p>Updates are manual. Back up important documents and check <a href="https://github.com/dotWrite/dotWrite/releases">GitHub Releases</a> for new versions. Moving from an internal build? Save each draft as a <strong>.write</strong> file first. The public beta uses a separate workspace.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="install" id="install" aria-labelledby="install-title">
+      <div class="wrap section">
+        <p class="eyebrow"><a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0">Community Beta · v0.2.0 ↗</a></p>
+        <h2 id="install-title">Install <em>DotWrite.</em></h2>
+        <p>Check your download against its SHA-256 checksum. <a href="https://github.com/dotWrite/dotWrite/blob/main/INSTALLATION.md">See step-by-step instructions</a>.</p>
+        <div class="platforms">
+          <div>
+            <h3><svg aria-hidden="true"><use href="#apple"/></svg>macOS · Apple Silicon</h3>
+            <p>Open the DMG and drag DotWrite to Applications.</p>
+            <p id="mac-warning"><strong>Gatekeeper may block first launch.</strong> The app and DMG are ad hoc signed without an Apple Developer ID or notarization. Read <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a>.</p>
+            <div><a class="button primary" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg" aria-describedby="mac-warning">Download DMG <svg aria-hidden="true"><use href="#down"/></svg></a><a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt">Mac checksum</a></div>
+          </div>
+          <div>
+            <h3><svg aria-hidden="true"><use href="#windows"/></svg>Windows · x64</h3>
+            <p>Open the EXE and follow the setup instructions.</p>
+            <p id="win-warning"><strong>SmartScreen may flag an unrecognized app.</strong> The app and installer are unsigned. Windows may report an unknown publisher. Read <a href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation">Microsoft’s guidance</a>.</p>
+            <div><a class="button primary" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe" aria-describedby="win-warning">Download EXE <svg aria-hidden="true"><use href="#down"/></svg></a><a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS-windows-x64.txt">Windows checksum</a></div>
+          </div>
         </div>
+        <p class="caution"><svg aria-hidden="true"><use href="#info"/></svg>Stop if the checksum differs. Keep security protections enabled and never override damage, malware or tampering warnings.</p>
       </div>
     </section>
   </main>
   <footer class="wrap">
-    <a class="brand" aria-label=".write – DotWrite home" href="./"><span>.</span>write</a>
-    <div><a href="https://github.com/dotWrite/dotWrite/releases">Releases</a><a href="https://github.com/dotWrite/dotWrite/blob/main/LICENSE">License</a><a href="https://github.com/dotWrite/dotWrite/blob/main/THIRD_PARTY_NOTICES.txt">Notices</a><a href="assets/Inter-LICENSE.txt">Font</a></div>
+    <a class="brand" aria-label=".write — DotWrite home" href="./"><span>.</span>write</a>
+    <nav aria-label="Resources">
+      <a href="#download">Download</a>
+      <a href="#uses" class="mobile">Use cases</a>
+      <a href="#faq" class="mobile">FAQ</a>
+      <a href="https://github.com/dotWrite/dotWrite/releases">Releases</a>
+      <a href="https://github.com/dotWrite/dotWrite/blob/main/SECURITY.md">Security</a>
+      <a href="https://github.com/dotWrite/dotWrite/blob/main/LICENSE">License</a>
+      <a href="https://github.com/dotWrite/dotWrite/blob/main/THIRD_PARTY_NOTICES.txt">Notices</a>
+      <a href="assets/Inter-LICENSE.txt">Inter</a>
+      <a href="assets/InstrumentSerif-LICENSE.txt">Instrument Serif</a>
+    </nav>
   </footer>
 </body>
 </html>
