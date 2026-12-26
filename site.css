@@ -84,6 +84,25 @@ h1 span {margin-left:.015em}
 .capture span {position:absolute;bottom:7%;right:3%;border-radius:50%;background:#fff;color:var(--ink);box-shadow:0 0 0 1px #132e4420,0 3px 10px #132e441a;display:grid;place-items:center;width:39px;height:39px;opacity:0}
 .capture:hover span,.capture:focus-visible span {opacity:1}
 
+/* Screenshot preview */
+html:has(.lightbox[open]) {overflow:hidden}
+.lightbox {padding:0;border:0;max-width:none;max-height:none;background:transparent;overflow:visible}
+.lightbox::backdrop {background:rgb(9 20 34 / 84%)}
+.close-preview {
+  display:grid;place-items:center;margin:0 0 10px auto;width:44px;height:44px;
+  border:none;border-radius:50%;background:var(--paper);color:var(--ink);cursor:pointer;
+}
+.close-preview svg {width:24px;height:24px}
+.close-preview:hover {background:#e9eef3;color:var(--blue)}
+.zoom {
+  display:block;padding:0;border:0;border-radius:10px;background:transparent;
+  overflow:auto;overscroll-behavior:contain;cursor:zoom-in;
+}
+.zoom,.zoom img {max-width:94vw;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px)}
+.zoom img {width:auto}
+.zoom[aria-pressed="true"] {cursor:zoom-out}
+.zoom[aria-pressed="true"] img {max-width:none;max-height:none}
+
 /* Measurements and feature examples */
 .facts {display:grid;grid-template-columns:repeat(3,1fr);text-align:center;width:min(940px,90%);padding-top:8px}
 .facts div+div {border-left:1px solid var(--rule)}

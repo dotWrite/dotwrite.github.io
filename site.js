@@ -25,3 +25,29 @@ choices.addEventListener('click', event => {
 choices.append(description)
 selectExample(choices.querySelector('a'))
 tour.classList.add('interactive')
+
+const lightbox = document.querySelector('.lightbox')
+if (lightbox?.showModal) {
+  const zoom = lightbox.querySelector('.zoom')
+  for (const link of document.querySelectorAll('a.capture, a.demo, .examples .text-link')) {
+    link.setAttribute('aria-haspopup', 'dialog')
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      const enlarged = new Image()
+      enlarged.alt = link.querySelector('img')?.alt || link.closest('article').querySelector('h3').textContent
+      enlarged.src = link.href
+      zoom.replaceChildren(enlarged)
+      zoom.setAttribute('aria-pressed', 'false')
+      zoom.setAttribute('aria-label', 'Zoom screenshot. ' + enlarged.alt)
+      link.focus({preventScroll: true})
+      lightbox.showModal()
+    })
+  }
+  zoom.addEventListener('click', () => {
+    zoom.setAttribute('aria-pressed', String(zoom.getAttribute('aria-pressed') !== 'true'))
+  })
+  lightbox.addEventListener('click', event => {
+    if (event.target === lightbox || event.target.closest('.close-preview')) lightbox.close()
+  })
+}
