@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DotWrite — Lightweight rich-text editor for Mac</title>
-  <meta name="description" content="Write notes, edit tables, format code and embed images in DotWrite. A free-forever, local-first rich-text editor for Apple Silicon Macs.">
+  <title>DotWrite — Lightweight rich-text editor for Mac and Windows</title>
+  <meta name="description" content="Write notes, edit tables, format code and embed images in DotWrite. Free forever, community-driven and local-first for Apple Silicon Macs and Windows x64.">
   <link rel="canonical" href="https://dotwrite.github.io/">
   <meta name="theme-color" content="#fafbf7">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DotWrite">
   <meta property="og:title" content="DotWrite — Just write.">
-  <meta property="og:description" content="A lightweight editor for notes, tables and code. Free forever. Your drafts stay on your Mac.">
+  <meta property="og:description" content="A lightweight editor for Mac and Windows. Free forever, with drafts saved on your device.">
   <meta property="og:url" content="https://dotwrite.github.io/">
   <meta property="og:image" content="https://dotwrite.github.io/assets/kyoto.png">
   <meta property="og:image:width" content="1920">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="An itinerary in DotWrite with an editable table and a floating toolbar">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DotWrite — Just write.">
-  <meta name="twitter:description" content="Notes, tables and code, saved on your Mac. Free forever.">
+  <meta name="twitter:description" content="Write notes, tables and code on Mac and Windows. Free forever.">
   <meta name="twitter:image" content="https://dotwrite.github.io/assets/kyoto.png">
   <link rel="icon" type="image/png" href="assets/dotwrite.png">
   <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,12 +30,12 @@
     "name": "DotWrite Community Edition",
     "alternateName": "DotWrite",
     "url": "https://dotwrite.github.io/",
-    "operatingSystem": "macOS (Apple Silicon)",
+    "operatingSystem": ["macOS (Apple Silicon)", "Windows x64"],
     "applicationCategory": "ProductivityApplication",
     "softwareVersion": "0.2.0",
     "description": "A local-first rich-text editor for notes, tables, code, images and file attachments.",
     "screenshot": "https://dotwrite.github.io/assets/kyoto.png",
-    "downloadUrl": "https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg",
+    "downloadUrl": ["https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg", "https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe"],
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
   }
   </script>
@@ -61,12 +61,18 @@
       <section class="hero wrap" aria-labelledby="tagline">
         <p class="edition"><i></i>DotWrite Community Beta <span>v0.2.0</span></p>
         <h1 id="tagline">Just <em>write.<svg viewBox="0 0 340 28" aria-hidden="true"><path fill="currentColor" d="M3 23C35 4 184-6 302 8q45 6 33 10Q187 4 30 23Q-5 29 3 23Z"/></svg></em></h1>
-        <p class="lead">A lightweight rich-text editor for Mac. Keep your notes, tables, code and images together, right on your device.</p>
+        <p class="lead">A lightweight rich-text editor for Mac and Windows. Keep your notes, tables, code and images together on your device.</p>
         <div class="actions">
-          <a class="cta" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download for Mac</a>
-          <a class="guide" href="#install">Installation guide <span aria-hidden="true">↓</span></a>
+          <div>
+            <a class="cta" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg" aria-describedby="mac-spec"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download for Mac</a>
+            <p class="specs" id="mac-spec">Apple Silicon <span>·</span> DMG <span>·</span> 7.3 MiB</p>
+          </div>
+          <div>
+            <a class="cta" href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe" aria-describedby="win-spec"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download for Windows</a>
+            <p class="specs" id="win-spec">Windows x64 <span>·</span> EXE <span>·</span> 5.6 MiB</p>
+          </div>
         </div>
-        <p class="specs">Apple Silicon <span>·</span> 7.3 MiB <span>·</span> Free forever</p>
+        <p class="specs">Free forever <span>·</span> <a class="guide" href="#install">Installation guide <span aria-hidden="true">↓</span></a></p>
       </section>
       <figure class="sample">
         <a class="window" href="assets/kyoto.png" aria-label="View full-size screenshot of a Kyoto itinerary in DotWrite"><img src="assets/kyoto.png" alt="Three drafts in DotWrite, with a Kyoto itinerary, editable table and floating formatting dock" fetchpriority="high" width="1920" height="1208"></a>
@@ -89,13 +95,14 @@
     <section class="wrap install" id="install" aria-labelledby="install-title">
       <div>
         <p class="label">Community Beta · v0.2.0</p>
-        <h2 id="install-title">Install on your Mac.</h2>
-        <p>For Apple Silicon. Windows is awaiting native testing.</p>
-        <p><strong>First launch</strong> — This beta is ad hoc signed, without an Apple Developer ID or notarization. Gatekeeper may block it. Read <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a> before opening it. Keep security protections enabled.</p>
+        <h2 id="install-title">Install DotWrite.</h2>
+        <p><strong>macOS</strong> — The app and DMG are ad hoc signed without Apple Developer ID or notarization. Gatekeeper may block first launch. Read <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a>.</p>
+        <p><strong>Windows</strong> — The installer and app are unsigned. <a href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation">Microsoft Defender SmartScreen</a> may flag an unrecognized app. Windows may show an unknown publisher.</p>
+        <p>Keep security protections enabled. Never override a malware or tampering warning.</p>
       </div>
       <ol>
-        <li><h3>Check your download</h3><p>Save the DMG and <a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt">checksum file</a> from <a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0">GitHub Releases</a> together. In that folder, run the command below. Stop if it fails.</p><code>shasum -a 256 -c SHA256SUMS.txt</code></li>
-        <li><h3>Drag DotWrite to Applications</h3><p>Open the DMG, drag the app into Applications and eject the disk image. Only launch a download you trust.</p></li>
+        <li><h3>Check your download</h3><p>Choose the <a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt">Mac checksum</a> or <a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS-windows-x64.txt">Windows checksum</a> from <a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0">GitHub Releases</a>. Follow the <a href="https://github.com/dotWrite/dotWrite/blob/main/INSTALLATION.md">SHA-256 instructions</a> for your platform. Stop if the hash differs.</p></li>
+        <li><h3>Install the app</h3><p>On Mac, open the DMG and drag DotWrite to Applications. On Windows, run the EXE and follow the setup instructions. Only open a download you trust.</p></li>
         <li><h3>Keep a portable copy</h3><p>Drafts save locally. Use <strong>File → Save As</strong> to keep a <strong>.write</strong> file with its attachments. Back up important work.</p></li>
       </ol>
     </section>

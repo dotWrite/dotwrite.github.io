@@ -32,10 +32,11 @@ h1 svg{position:absolute;width:100%;bottom:-.034em;left:3%;color:#73cda1;transfo
 .lead{font-size:clamp(18px,1.55vw,21px);font-weight:430;letter-spacing:-.022em;line-height:1.5;max-width:565px;color:var(--sub);margin:auto;text-wrap:balance}
 .actions{justify-content:center;gap:24px;margin:29px auto 14px}
 .cta,.guide{font-weight:600;line-height:1.4;gap:10px}
-.cta{border-radius:12px;background:var(--green);color:#fff;padding:16px 25px;box-shadow:0 2px 3px #123d2e1a,inset 0 1px 0 #ffffff35}
+.cta{justify-content:center;min-width:265px;border-radius:12px;background:var(--green);color:#fff;padding:16px 25px;box-shadow:0 2px 3px #123d2e1a,inset 0 1px 0 #ffffff35}
 .cta:hover{background:#075a46;color:white}
 .cta svg{width:19px;height:19px}
-.guide{font-size:15px;gap:7px}
+.actions .specs{margin-top:8px}
+.guide{display:inline-flex;font-size:14px;gap:2px}
 .guide span{font-size:18px}
 .specs{font-size:13px;letter-spacing:.005em;color:var(--sub)}
 .specs span{margin:0 5px}
@@ -94,8 +95,7 @@ footer div{color:var(--sub);font-size:13px;gap:22px}
   h1{font-size:17.3vw;margin:22px 0}
   .lead{max-width:400px;font-size:17px;line-height:1.55}
   .actions{flex-direction:column;gap:15px;margin:23px 0 9px}
-  .cta{justify-content:center;min-width:235px;padding-block:15px}
-  .guide{font-size:14px}
+  .cta{padding-block:15px}
   .intro{padding-bottom:44px}
   .intro:after{background-size:13px 13px}
   .sample{width:94%;padding:4px;border-radius:11px}
